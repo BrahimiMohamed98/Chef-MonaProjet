@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ألوان الشعار للمدرسة الخاصة */
+:root {
+  --primary-color: #058bb0;      /* الأزرق الرئيسي */
+  --secondary-color: #384B54;    /* الأزرق الرمادي الغامق */
+  --background-color: #ffffff;   /* الأبيض */
+  --light-text: #384B54;         /* نص غامق */
+  --hover-color: #04779a;        /* أزرق رئيسي أغمق قليلاً */
+}
+
+body {
+  background: var(--background-color) !important;
+  color: var(--light-text);
+}
+
+nav, .navbar, .bg-primary {
+  background: var(--primary-color) !important;
+  color: #fff !important;
+}
+
+h1, h2, h3, h4, h5, h6, .text-primary {
+  color: var(--primary-color) !important;
+}
+
+a, .link {
+  color: var(--primary-color);
+  transition: color 0.2s;
+}
+a:hover, .link:hover {
+  color: var(--hover-color);
+}
+
+.btn, button, .hero-cv, .hero-explore {
+  background: var(--primary-color) !important;
+  color: #fff !important;
+    border: none;
+  transition: background 0.2s;
+}
+.btn:hover, button:hover, .hero-cv:hover, .hero-explore:hover {
+  background: var(--hover-color) !important;
+}
+
+.card, .section-transition, .bg-white {
+  background: #fff !important;
+  color: var(--light-text) !important;
+  box-shadow: 0 4px 16px rgba(56, 75, 84, 0.08);
+  border-radius: 1.5rem;
+}
+
+/* تحسين ألوان الإدخال */
+input, textarea {
+  background: #f8fafd !important;
+  color: var(--light-text) !important;
+  border: 1.5px solid var(--primary-color) !important;
+  border-radius: 0.7rem;
+}
+
+/* تحسين ألوان الأزرار الثانوية */
+.btn-secondary, .bg-secondary {
+  background: var(--secondary-color) !important;
+  color: #fff !important;
+}
